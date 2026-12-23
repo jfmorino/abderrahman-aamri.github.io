@@ -6,7 +6,8 @@
 
 @media (min-width: 1024px) {
   header {
-    background-color: oklch(98% 0 0);
+    /* background-color: oklch(98% 0 0); */
+    background-color: oklch(52.849% 0.20621 28.158);
     position: relative;
     z-index: 1000;
     display: flex;
