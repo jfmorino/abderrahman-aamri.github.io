@@ -803,9 +803,6 @@
 
 /* SMALL: Phone */
 @media (max-width: 767px) {
-
-
-
   main .home-sm {
     display: flex;
     flex-direction: column;
